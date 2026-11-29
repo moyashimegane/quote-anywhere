@@ -1,0 +1,15 @@
+{
+  "name": "quote-anywhere",
+  "description": "マウスで選択したテキストを、プロンプトの文の途中にも引用として差し込むClaude Codeのmod",
+  "owner": {
+    "name": "moyashimegane",
+    "url": "https://github.com/moyashimegane"
+  },
+  "plugins": [
+    {
+      "name": "quote-anywhere",
+      "source": "./",
+      "description": "マウスで選択したテキストを、/quoteの後のスペースか/quoのTab補完で、プロンプトのどこにでも引用として差し込む"
+    }
+  ]
+}

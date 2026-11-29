@@ -1,0 +1,12 @@
+{
+  "name": "quote-anywhere",
+  "description": "マウスで選択したテキストを、各行頭に「> 」を付けた引用にしてプロンプトに差し込む。プロンプトの先頭でも文の途中でも、/quoteの後にスペースを押すか、/quoなどをTabで/quoteに補完すると、その/quoteが引用に置き換わる（/quote→Enterでは入らない）。fullscreenレンダラーで動く。",
+  "version": "0.1.0",
+  "author": {
+    "name": "moyashimegane",
+    "url": "https://github.com/moyashimegane"
+  },
+  "homepage": "https://github.com/moyashimegane/quote-anywhere",
+  "repository": "https://github.com/moyashimegane/quote-anywhere",
+  "license": "MIT"
+}

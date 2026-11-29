@@ -1,0 +1,5 @@
+.DS_Store
+
+# Claude Codeがmodを読み込むたびに書き出す型定義とtsconfig
+.claude-plugin/types/
+tsconfig.json
