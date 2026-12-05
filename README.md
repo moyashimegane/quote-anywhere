@@ -38,7 +38,7 @@ Claude Codeのmodです。マウスで選択した文を、プロンプトに引
 
 ## 動く条件
 
-- Claude Code v2.1.287以降（modが使える版）。v2.1.332で確認しました。
+- Claude Code v2.1.300以降（このmodが使う機能がそろった版）。v2.1.332で確認しました。
 - fullscreenレンダラー（`/tui fullscreen`）。modがマウスの選択を読めるのは、fullscreenのときだけです。
 
 ## 入れ方
